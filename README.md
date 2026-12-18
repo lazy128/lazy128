@@ -2,20 +2,14 @@
 
 <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTAwbTBia3VseXNtYjg3M255NHVjanVqcnYxemx6ZWI4ZHF6NnR3OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RgZFvGuI4OxLjuSvRF/giphy.gif" width="100%" alt="late night rain" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1a1b27,100:1e1b4b&height=115&text=Nguy%E1%BB%85n%20L%C3%AA%20Duy&fontSize=38&fontColor=e2e8f0&fontAlignY=42&desc=Software%20Engineer%20%C2%B7%20Backend%20%26%20Cloud%20Systems%20%C2%B7%20HCMUT&descAlignY=74&descSize=15&animation=fadeIn" width="100%" alt="Nguyễn Lê Duy Header" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1a1b27,100:1e1b4b&height=115&text=Nguy%E1%BB%85n%20L%C3%AA%20Duy&fontSize=38&fontColor=e2e8f0&fontAlignY=42&desc=Software%20Engineer%20%7C%20Backend%20%2F%20Cloud%20Systems%20%7C%20HCMUT&descAlignY=74&descSize=15&animation=fadeIn" width="100%" alt="Nguyễn Lê Duy Header" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=70A5FD&center=true&vCenter=true&width=640&height=52&lines=Backend+%26+Cloud+Systems+Engineer;Spring+Boot+%C2%B7+Node.js+%C2%B7+FastAPI+%C2%B7+Next.js;Docker+%C2%B7+Kubernetes+(K3s)+%C2%B7+AWS+%C2%B7+Terraform;CS+%40+HCMUT+%C2%B7+JLPT+N3+in+Progress" alt="Typing SVG" />
 
 <p>
-  <a href="https://portfolio-public-three.vercel.app">
-    <img src="https://img.shields.io/badge/3D_Portfolio-Live-70a5fd?style=flat-square&logo=vercel&logoColor=white" alt="3D Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/duy-nguy%E1%BB%85n-511549388/">
-    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin-white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:duynguyen1282005@gmail.com">
-    <img src="https://img.shields.io/badge/Email-duynguyen1282005%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://portfolio-public-three.vercel.app"><img src="https://img.shields.io/badge/3D_Portfolio-Live-70a5fd?style=flat-square&logo=vercel&logoColor=white" alt="3D Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/duy-nguy%E1%BB%85n-511549388/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin-white" alt="LinkedIn" /></a>
+  <a href="mailto:duynguyen1282005@gmail.com"><img src="https://img.shields.io/badge/Email-duynguyen1282005%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=lazy128&label=Views&color=6366f1&style=flat-square" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/lazy128?label=Followers&style=flat-square&color=38bdae" alt="GitHub Followers" />
 </p>
